@@ -1,0 +1,150 @@
+/* General Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+body {
+    background: #f3f3f3;
+    color: #333;
+    font-size: 16px;
+    line-height: 1.6;
+    padding-bottom: 50px;
+}
+
+/* Header */
+.header-div {
+    background-color: #004f5c;  /* Darker blue */
+    color: white;
+    padding: 20px;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: white;
+    text-decoration: none;
+}
+
+.logo-img {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+}
+
+.menu {
+    display: flex;
+    gap: 20px;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+.menu a:hover {
+    color: #ff914d;  /* Orange accent color */
+}
+
+/* Image Slider */
+.image-slider {
+    width: 80%;
+    margin: 20px auto;
+}
+
+.slick-slide img {
+    width: 100%;  /* Image will take full width of the container */
+    height: auto;
+    border-radius: 10px;
+    margin: 0 auto;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* Booking */
+.booking {
+    text-align: center;
+    padding: 20px;
+}
+
+.destination-title {
+    font-size: 36px;
+    margin-bottom: 20px;
+    color: #ff914d;  /* Orange accent color */
+}
+
+/* Itinerary */
+.itinerary {
+    padding: 20px;
+    font-size: 18px;
+}
+
+.itinerary p {
+    margin: 10px 0;
+}
+
+/* Booking Form */
+.booking-form {
+    padding: 30px;
+    background-color: #fff;
+    color: #333;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    margin: 20px auto;
+    width: 80%;
+    max-width: 500px;
+    border-radius: 8px;
+}
+
+.booking-form input {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    font-size: 16px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+.booking-form button {
+    background-color: #ff914d;  /* Orange accent color */
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    font-size: 18px;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.booking-form button:hover {
+    background-color: #ff6a00;  /* Darker orange */
+}
+
+.booking-form input[type="submit"] {
+    background-color: #004f5c;  /* Dark blue */
+    border-radius: 5px;
+    color: white;
+}
+
+.booking-form input[type="submit"]:hover {
+    background-color: #003742;  /* Even darker blue */
+}
+
+/* Footer */
+.footer {
+    background-color: #004f5c;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    position: fixed;
+    width: 100%;
+    bottom: 0;
+}

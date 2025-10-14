@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Royal Travels - About Us</title>
+  <link rel="stylesheet" href="about.css">
+  <script defer src="about.js"></script>
+  <link rel="shortcut icon" href="iconp.jpg" type="image/x-icon">
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+
+<body>
+  <!-- Header Section -->
+  <div class="header-div">
+    <header class="header">
+      <a href="index.html" class="logo">Royal Travels</a>
+      <a href="index.html">
+        <img src="img/logo.jpg" alt="Logo" class="logo-img">
+      </a>
+    </header>
+    <nav class="menu">
+      <a href="index.html">Home</a>
+      <a href="about.html">About Us</a>
+      <a href="destinations.html">Destinations</a>
+      <a href="traveltips.html">Travel Tips</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+
+  <!-- About Section -->
+  <div class="container">
+    <section class="about-heading" data-aos="fade-up">
+      <h1>What You'll Learn Here</h1>
+    </section>
+
+    <section class="about-maincontent">
+      <p>If you’ve ever wanted to learn how to travel cheaper, experience the local side of a destination, and turn your dream trip into a reality, you are in the right place. This website will give you road-tested tips, advice, and suggestions so you can see more for less.</p>
+
+      <div class="about-content">
+        <img src="img/About.jpg" alt="About Travel" class="about-img" data-aos="fade-left">
+        <div class="about-text" data-aos="fade-right">
+          <p>Every day I wake up with one goal in mind: <b>“How can I help other people travel better for less?”</b> The mission here is to produce the most comprehensive travel guides out there.</p>
+
+          <p>Unlike many other travel websites, you won’t find sponsored content or paid trips here. Every place, hostel, restaurant, or attraction has been personally visited by me (or one of my guest columnists) and <b>we pay our own way</b>.</p>
+
+          <p>Every company recommended here is unique, useful, and used by us – not ones that have paid us for advertising.</p>
+
+          <p><b>This website is about showing you what it’s really like on the road – not some glossy ad for a travel brand.</b></p>
+
+          <p>So come, read, learn, and send a postcard from the road!</p>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- Back to Top Button -->
+  <button id="backToTop" class="back-to-top-btn">↑</button>
+
+  <footer>
+    <p>Copyright &copy; 2024. Royal Travels.</p>
+  </footer>
+
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+    // Initialize AOS (scroll animation library)
+    AOS.init({ duration: 1200 });
+
+    // Back-to-top button functionality
+    const backToTopBtn = document.getElementById('backToTop');
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 200) {
+        backToTopBtn.style.display = 'block';
+      } else {
+        backToTopBtn.style.display = 'none';
+      }
+    });
+    backToTopBtn.addEventListener('click', () => {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+  </script>
+</body>
+</html>

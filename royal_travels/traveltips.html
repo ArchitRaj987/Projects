@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Royal Travels - Travel Tips</title>
+  <link rel="stylesheet" href="traveltips.css">
+  <link rel="shortcut icon" href="iconp.jpg" type="image/x-icon">
+  <script defer src="traveltips.js"></script>
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+
+<body>
+  <!-- Header Section -->
+  <div class="header-div">
+    <header class="header">
+      <a href="index.html" class="logo">Royal Travels</a>
+      <a href="index.html">
+        <img src="img/logo.jpg" alt="Logo" class="logo-img">
+      </a>
+    </header>
+    <nav class="menu">
+      <a href="index.html">Home</a>
+      <a href="about.html">About Us</a>
+      <a href="destinations.html">Destinations</a>
+      <a href="traveltips.html">Travel Tips</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+
+  <!-- Travel Tips Main Content -->
+  <div class="container">
+    <section class="travel-heading" data-aos="fade-up">
+      <h1>Expert Travel Tips for Your Next Adventure</h1>
+      <p>Learn how to travel smarter, cheaper, and longer!</p>
+    </section>
+
+    <section class="travel-tips">
+      <div class="tip" data-aos="fade-right">
+        
+        <div class="tip-text">
+          <h2>Packing Smart</h2>
+          <p>Always pack light and carry versatile clothing. Rolling your clothes instead of folding saves a lot of space. Remember, less is more!</p>
+        </div>
+      </div>
+
+      <div class="tip" data-aos="fade-left">
+        
+        <div class="tip-text">
+          <h2>Budget Like a Pro</h2>
+          <p>Create a daily budget and track your expenses. Eat local street food, use public transport, and choose hostels to save money while experiencing authentic culture.</p>
+        </div>
+      </div>
+
+      <div class="tip" data-aos="fade-right">
+        
+        <div class="tip-text">
+          <h2>Stay Safe</h2>
+          <p>Keep digital copies of your important documents. Be aware of your surroundings and avoid showing off valuables. Trust your instincts!</p>
+        </div>
+      </div>
+
+      <div class="tip" data-aos="fade-left">
+        
+        <div class="tip-text">
+          <h2>Connect with Locals</h2>
+          <p>Talk to locals to discover hidden gems and get insider tips. Respect their culture and traditions for a more meaningful travel experience.</p>
+        </div>
+      </div>
+
+      <div class="tip" data-aos="fade-right">
+       
+        <div class="tip-text">
+          <h2>Embrace Adventure</h2>
+          <p>Step out of your comfort zone. Try new foods, activities, and experiences. Traveling is all about growth and exploration!</p>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- Back to Top Button -->
+  <button id="backToTop" class="back-to-top-btn">↑</button>
+
+  <footer>
+    <p>Copyright &copy; 2024. Royal Travels.</p>
+  </footer>
+
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+    // Initialize AOS (scroll animation library)
+    AOS.init({ duration: 1200 });
+
+    // Back-to-top button functionality
+    const backToTopBtn = document.getElementById('backToTop');
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 200) {
+        backToTopBtn.style.display = 'block';
+      } else {
+        backToTopBtn.style.display = 'none';
+      }
+    });
+    backToTopBtn.addEventListener('click', () => {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+  </script>
+</body>
+</html>

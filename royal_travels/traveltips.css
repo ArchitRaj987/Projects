@@ -1,0 +1,152 @@
+/* General Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+  }
+  
+  body {
+    background-color: #f9f9f9;
+    color: #333;
+    line-height: 1.6;
+    padding-bottom: 50px;
+  }
+  
+  .header-div {
+    background: linear-gradient(90deg, #00c3ff, #0079ff);
+    color: white;
+    box-shadow: 0px 10px 20px rgba(0, 0, 0, 0.2);
+  }
+  
+  .header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 10%;
+  }
+  
+  .logo {
+    font-size: 28px;
+    font-weight: bold;
+    text-decoration: none;
+    color: white;
+  }
+  
+  .logo-img {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+  }
+  
+  .menu {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+  }
+  
+  .menu a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 18px;
+    transition: color 0.3s;
+  }
+  
+  .menu a:hover {
+    color: #ffe600;
+  }
+  
+  .container {
+    padding: 60px 10%;
+  }
+  
+  /* Travel Tips Section */
+  .travel-heading {
+    text-align: center;
+    margin-bottom: 50px;
+  }
+  
+  .travel-heading h1 {
+    font-size: 42px;
+    font-weight: 700;
+    color: #0079ff;
+    margin-bottom: 10px;
+  }
+  
+  .travel-heading p {
+    font-size: 20px;
+    color: #555;
+  }
+  
+  .travel-tips {
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+  }
+  
+  .tip {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    background: #fff;
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 0px 10px 20px rgba(0, 0, 0, 0.05);
+    flex-wrap: wrap;
+  }
+  
+  .tip img {
+    max-width: 400px;
+    width: 100%;
+    border-radius: 15px;
+    object-fit: cover;
+  }
+  
+  .tip-text {
+    flex: 1;
+  }
+  
+  .tip-text h2 {
+    font-size: 28px;
+    margin-bottom: 15px;
+    color: #00c3ff;
+  }
+  
+  .tip-text p {
+    font-size: 18px;
+    color: #555;
+    line-height: 1.8;
+  }
+  
+  /* Back to Top Button */
+  .back-to-top-btn {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    background-color: #0079ff;
+    color: white;
+    border: none;
+    padding: 15px 20px;
+    font-size: 20px;
+    border-radius: 50%;
+    display: none;
+    cursor: pointer;
+    box-shadow: 0px 5px 10px rgba(0,0,0,0.3);
+    transition: background-color 0.3s;
+  }
+  
+  .back-to-top-btn:hover {
+    background-color: #00c3ff;
+  }
+  
+  /* Footer */
+  footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #0079ff;
+    color: white;
+    margin-top: 50px;
+    font-size: 16px;
+  }
+  

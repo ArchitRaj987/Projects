@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Kerala - Royal Travels</title>
+    <!-- Link to Slick Carousel CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/slick-carousel/slick/slick.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/slick-carousel/slick/slick-theme.css" />
+    <!-- Link to custom CSS file -->
+    <link rel="stylesheet" href="Kerala.css">
+    <link rel="shortcut icon" href="iconp.jpg" type="image/x-icon">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/slick-carousel/slick/slick.min.js"></script>
+</head>
+
+<body>
+
+    <!-- Header Section -->
+    <div class="header-div">
+        <header class="header">
+            <a href="index.html" class="logo">Royal Travels</a>
+            <a href="index.html"><img src="img/logo.jpg" class="logo-img" alt="Logo"></a>
+            <hr style="width:80%">
+        </header>
+        <center>
+            <nav class="menu">
+                <a href="index.html">Home</a>
+                <a href="about.html">About Us</a>
+                <a href="destinations.html">Destinations</a>
+                <a href="traveltips.html">Travel Tips</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+        </center>
+    </div>
+
+    <!-- Main Content Section -->
+    <div class="travel-container">
+        <div class="booking">
+            <h2 class="destination-title">Explore Kerala - Nature's Paradise</h2>
+
+            <!-- Image Slider (Slick Carousel) -->
+            <div class="image-slider">
+                <div><img src="img/Kerala1.jpg" alt="Kerala1" class="slide"></div>
+                <div><img src="img/Kerala2.jpg" alt="Kerala2" class="slide"></div>
+                <div><img src="img/Kerala3.jpg" alt="Kerala3" class="slide"></div>
+                <div><img src="img/Kerala4.jpg" alt="Kerala4" class="slide"></div>
+                <div><img src="img/Kerala5.jpg" alt="Kerala5" class="slide"></div>
+            </div>
+
+            <script>
+                $(document).ready(function () {
+                    // Initialize Slick Carousel
+                    $('.image-slider').slick({
+                        dots: true,  // Show navigation dots
+                        arrows: false,  // Hide next/prev arrows
+                        autoplay: true,  // Enable automatic transition
+                        autoplaySpeed: 3000,  // Auto-slide every 3 seconds
+                        fade: true,  // Fade transition between images
+                        speed: 1000,  // Transition speed
+                        cssEase: 'ease-in-out',  // Smooth easing effect
+                    });
+                });
+            </script>
+
+            <!-- Day-wise Itinerary -->
+            <div class="itinerary">
+                <p><b>Day 1:</b> Arrival in Kochi | Check-in to Resort | Evening at Leisure</p>
+                <hr>
+                <p><b>Day 2:</b> Kochi City Tour | Fort Kochi | Mattancherry Palace</p>
+                <hr>
+                <p><b>Day 3:</b> Visit Munnar | Tea Plantations | Eravikulam National Park</p>
+                <hr>
+                <p><b>Day 4:</b> Visit Thekkady | Periyar Wildlife Sanctuary | Boat Ride</p>
+                <hr>
+                <p><b>Day 5:</b> Visit Alleppey | Houseboat Ride in Backwaters</p>
+                <hr>
+                <p><b>Day 6:</b> Visit Kovalam | Beach Day | Lighthouse Visit</p>
+                <hr>
+                <p><b>Day 7:</b> Breakfast at Resort | Departure</p>
+            </div>
+
+            <!-- Booking Form -->
+            <div class="booking-form">
+                <h3>Book Your Kerala Vacation Now!</h3>
+                <form method="POST" action="save_booking.php" id="booking-form" onsubmit="return validateForm()">
+                    <input type="hidden" name="destination" value="Kerala">
+                    <input type="hidden" name="price" id="hidden_price">  <!-- Hidden field for price -->
+                    
+                    
+                    
+                    <label for="name">Name:</label>
+                    <input type="text" id="name" name="name" required><br>
+                
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required><br>
+                
+                    <label for="mobile">Mobile:</label>
+                    <input type="tel" id="mobile" name="mobile" required><br>
+                
+                    <label for="adults">Adults:</label>
+                    <input type="number" id="adults" name="adults" min="1" max="10" required><br>
+                
+                    <label for="child">Children:</label>
+                    <input type="number" id="child" name="child" min="0" max="5" required><br>
+                
+                    <label for="price">Total Price:</label>
+                    <input type="text" id="price" name="price" disabled><br>
+                
+                    <button type="button" onclick="totalPrice()">Calculate Total</button>
+                    <input type="submit" value="Confirm Booking">
+                </form>
+                
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        Copyright &copy; 2020. Royal Travels.
+    </footer>
+    
+
+
+    <!-- Validation and Price Calculation Scripts -->
+    <script>
+        // Function to calculate total price
+        function totalPrice() {
+    var val1 = document.getElementById('adults').value;
+    var val2 = document.getElementById('child').value;
+    var total = (val1 * 55110) + (val2 * (55110 / 2));  // Adults and Children Price Calculation
+    document.getElementById('price').value = total;
+    document.getElementById('hidden_price').value = total;  // Setting the hidden price field
+}
+
+
+
+        // Client-side form validation function
+        function validateForm() {
+            var name = document.getElementById('name').value;
+            var email = document.getElementById('email').value;
+            var mobile = document.getElementById('mobile').value;
+            var adults = document.getElementById('adults').value;
+            var child = document.getElementById('child').value;
+
+            // Name validation
+            if (name === "") {
+                alert("Please fill in your name!");
+                return false;
+            }
+
+            // Email validation
+            var emailPattern = /^[a-zA-Z0-9._-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,6}$/;
+            if (!emailPattern.test(email)) {
+                alert("Please enter a valid email!");
+                return false;
+            }
+
+            // Mobile validation
+            var mobilePattern = /^[0-9]{10}$/;
+            if (!mobilePattern.test(mobile)) {
+                alert("Please enter a valid 10-digit mobile number!");
+                return false;
+            }
+
+            // Adults validation
+            if (adults < 1 || adults > 10) {
+                alert("Please enter a valid number of adults (1-10)!");
+                return false;
+            }
+
+            // Children validation
+            if (child < 0 || child > 5) {
+                alert("Please enter a valid number of children (0-5)!");
+                return false;
+            }
+
+            // All validations passed
+            return true;
+        }
+    </script>
+
+</body>
+</html>

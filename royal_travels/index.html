@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Royal Travels - Homepage</title>
+  <link rel="stylesheet" href="index.css">
+  <link rel="shortcut icon" href="iconp.jpg" type="image/x-icon">
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+
+<body>
+  <!-- Loader -->
+  <div id="loader">
+    <div class="spinner"></div>
+  </div>
+
+  <header class="header">
+    <div class="logo">
+      <img src="img/logo.jpg" alt="Royal Travels Logo">
+      <a href="index.html" class="title">Royal Travels</a>
+    </div>
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="about.html">About Us</a>
+      <a href="destinations.html">Destinations</a>
+      <a href="traveltips.html">Travel Tips</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero" data-aos="fade-up">
+    <h1>Start Planning Your Next Adventure</h1>
+    <p>Discover breathtaking destinations and unforgettable experiences with Royal Travels.</p>
+    <a href="destinations.html" class="btn">Explore Destinations</a>
+  </section>
+
+  <section class="content" data-aos="fade-up">
+    <div class="text-block">
+      <p>It can be hard to know where to start when planning your dream trip.</p>
+      <p>Travel can seem daunting with so much information available, and the longer you go away, the more things you seem to have to think about.</p>
+      <p>I want to make planning your next gap year, family vacation, around-the-world, or backpacking trip simple and easy.</p>
+      <p>On this page, you’ll find a curated list of the best articles related to planning trips – whether it’s a two-week vacation to Italy or a year-long trip around the world.</p>
+      <p>Travel is more than just getting up and going. It’s about being knowledgeable so you can travel better, cheaper, and longer.</p>
+    </div>
+    <div class="content-img">
+      <img src="img/Homepage.jpg" alt="Travel Image">
+    </div>
+  </section>
+
+  <section class="banner" data-aos="fade-up">
+    <img src="img/Homepage2.png" alt="Royal Banner">
+  </section>
+
+  <footer class="footer">
+    <p>Copyright &copy; 2020. Royal Travels.</p>
+  </footer>
+
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+    AOS.init({
+      duration: 1200,
+    });
+
+    // Hide loader after page load
+    window.addEventListener('load', function () {
+      const loader = document.getElementById('loader');
+      loader.style.display = 'none';
+    });
+  </script>
+</body>
+</html>

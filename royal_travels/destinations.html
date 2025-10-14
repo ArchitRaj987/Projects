@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Destinations - Royal Travels</title>
+    <link rel="stylesheet" href="destinations.css">
+    <script defer src="js/script.js"></script>
+    <link rel="shortcut icon" href="iconp.jpg" type="image/x-icon">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Header Section -->
+    <div class="header-div">
+        <header class="header">
+            <a href="index.html" class="logo">Royal Travels</a>
+            <a href="index.html"><img src="img/logo.jpg" alt="Logo" class="logo-img"></a>
+            <hr style="width:80%">
+        </header>
+
+        <center>
+            <nav class="menu">
+                <a href="index.html">Home</a>
+                <a href="about.html">About Us</a>
+                <a href="destinations.html">Destinations</a>
+                <a href="traveltips.html">Travel Tips</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+        </center>
+    </div>
+
+    <!-- Main Content -->
+    <div class="container">
+        <section class="destination-heading" data-aos="fade-up">
+            <h1>Our Top Destinations</h1>
+        </section>
+
+        <div class="destination-grid">
+            <div class="destination-card" data-aos="fade-right">
+                <a href="Italy.html">
+                    <img src="img/Venice.jpg" alt="Venice" class="destination-img">
+                    <figcaption>Meticulous Italy - Soulmate Special</figcaption>
+                </a>
+            </div>
+            <div class="destination-card" data-aos="fade-left">
+                <a href="Bali.html">
+                    <img src="img/Bali.jpg" alt="Bali" class="destination-img">
+                    <figcaption>Discover Bali - Top Attractions</figcaption>
+                </a>
+            </div>
+            <div class="destination-card" data-aos="fade-right">
+                <a href="Bhutan.html">
+                    <img src="img/Bhutan.jpg" alt="Bhutan" class="destination-img">
+                    <figcaption>Amazing Bhutan - Summer Special</figcaption>
+                </a>
+            </div>
+            <div class="destination-card" data-aos="fade-left">
+                <a href="Kerala.html">
+                    <img src="img/Kerala.jpg" alt="Kerala" class="destination-img">
+                    <figcaption>Kerala Paradise</figcaption>
+                </a>
+            </div>
+            <div class="destination-card" data-aos="fade-right">
+                <a href="Dubai.html">
+                    <img src="img/Dubai.jpg" alt="Dubai" class="destination-img">
+                    <figcaption>Best of Dubai Adventure</figcaption>
+                </a>
+            </div>
+            <div class="destination-card" data-aos="fade-left">
+                <a href="Australia.html">
+                    <img src="img/Australia.jpg" alt="Australia" class="destination-img">
+                    <figcaption>Australian Holiday</figcaption>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scroll to Top Button -->
+    <button id="backToTop" class="back-to-top-btn">↑</button>
+
+    <footer>
+        <p>Copyright &copy; 2020. Royal Travels. </p>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        // Initialize AOS (scroll animation library)
+        AOS.init({ duration: 1200 });
+
+        // Back to top button functionality
+        const backToTopBtn = document.getElementById('backToTop');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 200) {
+                backToTopBtn.style.display = 'block';
+            } else {
+                backToTopBtn.style.display = 'none';
+            }
+        });
+        backToTopBtn.addEventListener('click', () => {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+    </script>
+
+</body>
+
+</html>
